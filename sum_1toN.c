@@ -1,4 +1,4 @@
-//Exercício - Escreva um programa que leia um número inteiro positivo N e calcule a soma dos números de 1 até N utilizando um laço.
+//Exercise - Write a program that reads a positive integer N and calculates the sum of all numbers from 1 to N using a loop
 
 #include <stdio.h>
 
